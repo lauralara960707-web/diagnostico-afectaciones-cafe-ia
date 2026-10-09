@@ -8,8 +8,8 @@
 
 - Laura Lara
 - Aldo Patiño
-- [Nombre del integrante 3]
-- [Nombre del integrante 4]
+- Juliana Alarcon 
+- Leslie Pérez
 
 ## 2. Descripción del proyecto
 
