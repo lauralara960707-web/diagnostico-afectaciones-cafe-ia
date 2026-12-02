@@ -1,5 +1,0 @@
-modelo,cv_aleatoria,cv_bloques_25id,diferencia
-R1 | xgboost,0.8041,0.7967,0.0074
-R2_hoja | regresion_logistica,0.7397,0.732,0.0077
-R2_orig | regresion_logistica,0.7548,0.7358,0.019
-BASE: R1 | regresion_logistica,0.7671,0.7616,0.0055
