@@ -1,0 +1,9 @@
+base externa,contraste,EE,"DMD α=0,05 (Holm m=2: 0,025)","DMD Holm peor caso (0,05/7)","DMD Holm mejor caso (0,05)"
+"RoCoLe (≈1.300 hojas roya/sana, aprox.)",H1: caída del base,0.0259,0.0798,,
+"RoCoLe (≈1.300 hojas roya/sana, aprox.)",Δ caídas: diferencia R1_xgb - base (pareada),0.0215,,0.0758,0.0601
+"RoCoLe (≈1.300 hojas roya/sana, aprox.)",Δ caídas: diferencia R2_hoja - base (pareada),0.0331,,0.117,0.0928
+"RoCoLe (≈1.300 hojas roya/sana, aprox.)",Δ caídas: diferencia R2_orig - R2_hoja (pareada),0.0338,,0.1192,0.0946
+Huila (1.120 hojas),H1: caída del base,0.026,0.0803,,
+Huila (1.120 hojas),Δ caídas: diferencia R1_xgb - base (pareada),0.0216,,0.0763,0.0605
+Huila (1.120 hojas),Δ caídas: diferencia R2_hoja - base (pareada),0.0334,,0.1178,0.0935
+Huila (1.120 hojas),Δ caídas: diferencia R2_orig - R2_hoja (pareada),0.034,,0.12,0.0952

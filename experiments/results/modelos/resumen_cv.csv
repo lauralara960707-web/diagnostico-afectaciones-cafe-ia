@@ -1,0 +1,15 @@
+conjunto,clasificador,config,mean,std,ee
+R1,bosque_aleatorio,19,0.7748,0.0387,0.0173
+R1,regresion_logistica,4,0.7671,0.0196,0.0088
+R1,svm_rbf,0,0.7435,0.0432,0.0193
+R1,xgboost,1,0.8041,0.0352,0.0157
+R2_hoja,bosque_aleatorio,15,0.6871,0.0157,0.007
+R2_hoja,regresion_logistica,1,0.7397,0.0216,0.0097
+R2_hoja,svm_rbf,0,0.7335,0.0321,0.0143
+R2_hoja,xgboost,6,0.7465,0.0169,0.0076
+R2_orig,bosque_aleatorio,11,0.7035,0.0291,0.013
+R2_orig,regresion_logistica,0,0.7548,0.0314,0.0141
+R2_orig,svm_rbf,4,0.7481,0.0321,0.0144
+R2_orig,xgboost,12,0.7574,0.0381,0.017
+fondo_hoja,regresion_logistica,0,0.1929,0.0304,0.0136
+fondo_orig,regresion_logistica,5,0.4051,0.0319,0.0143

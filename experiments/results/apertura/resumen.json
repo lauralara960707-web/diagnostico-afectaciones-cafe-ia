@@ -1,0 +1,138 @@
+{
+ "H1": {
+  "RoCoLe": {
+   "p": 9.999000099990002e-05,
+   "umbral_holm": 0.025,
+   "rechaza": true
+  },
+  "Huila": {
+   "p": 9.999000099990002e-05,
+   "umbral_holm": 0.05,
+   "rechaza": true
+  }
+ },
+ "secundarias_holm": {
+  "S2|Huila": {
+   "p": 0.00019998000199980003,
+   "umbral_holm": 0.0071428571428571435,
+   "rechaza": true
+  },
+  "S3|RoCoLe": {
+   "p": 0.00019998000199980003,
+   "umbral_holm": 0.008333333333333333,
+   "rechaza": true
+  },
+  "S4|RoCoLe": {
+   "p": 0.00039996000399960006,
+   "umbral_holm": 0.01,
+   "rechaza": true
+  },
+  "S1|Huila": {
+   "p": 0.001999800019998,
+   "umbral_holm": 0.0125,
+   "rechaza": true
+  },
+  "S1|RoCoLe": {
+   "p": 0.0025997400259974,
+   "umbral_holm": 0.016666666666666666,
+   "rechaza": true
+  },
+  "S2|RoCoLe": {
+   "p": 0.009599040095990401,
+   "umbral_holm": 0.025,
+   "rechaza": true
+  },
+  "S4|Huila": {
+   "p": 0.6605339466053395,
+   "umbral_holm": 0.05,
+   "rechaza": false
+  }
+ },
+ "m_familia": 7,
+ "rocole": {
+  "conteos_todas_las_fotos": {
+   "sana": 791,
+   "roya_1": 344,
+   "arañita": 167,
+   "roya_2": 166,
+   "roya_3": 62,
+   "roya_4": 30
+  },
+  "publicado": {
+   "sana": 791,
+   "arañita": 167,
+   "roya_1": 344,
+   "roya_2": 166,
+   "roya_3": 62,
+   "roya_4": 30
+  },
+  "discordancias_estado": 8,
+  "unicas": 1493,
+  "excluidas_por_duplicado_discordante": 12,
+  "sin_severidad_por_nivel_discordante": 15,
+  "envés_roya": 268,
+  "envés_sana": 377,
+  "unidades_envés": 310,
+  "mayor_unidad_envés_plantas": 20,
+  "diferencia_frente_a_publicado": {
+   "sana": 0,
+   "arañita": 0,
+   "roya_1": 0,
+   "roya_2": 0,
+   "roya_3": 0,
+   "roya_4": 0
+  }
+ },
+ "prevalencia_interna_roya_sobre_roya_y_sana": 0.6557377049180327,
+ "papel_modelos": {
+  "base": "principal",
+  "S1": "secundario",
+  "S2": "secundario",
+  "S3": "secundario",
+  "S4": "secundario",
+  "E1": "exploratorio",
+  "E2": "exploratorio"
+ },
+ "sev1_vs_sana_recall_roya": {
+  "base": 0.64,
+  "S1": 0.92,
+  "S2": 0.78,
+  "S3": 0.78,
+  "S4": 0.92,
+  "E1": 0.88,
+  "E2": 0.82
+ },
+ "huila": {
+  "roya": 847,
+  "sana": 273
+ },
+ "interna": {
+  "n": 254,
+  "roya": 80,
+  "sana": 42
+ },
+ "sev1_vs_sana_f1": {
+  "base": 0.8786159954622802,
+  "S1": 0.9682027077381692,
+  "S2": 0.8719371869500474,
+  "S3": 0.8816091954022989,
+  "S4": 0.9615196078431373,
+  "E1": 0.9680851063829787,
+  "E2": 0.891025641025641
+ },
+ "rocole_haz_f1": {
+  "base": 0.48773918410863587,
+  "S1": 0.5934264912927925,
+  "S2": 0.6274105731514548,
+  "S3": 0.5118278279079383,
+  "S4": 0.6101435495466245,
+  "E1": 0.7110528870442095,
+  "E2": 0.6124102624455691
+ },
+ "referencia_bloques_base": 0.856,
+ "caida_base_vs_referencia_bloques": {
+  "RoCoLe": 0.3212229869621174,
+  "Huila": 0.46445331906475984
+ },
+ "falsa_alarma_base_todas_no_roya_interna": 0.028735632183908046
+}

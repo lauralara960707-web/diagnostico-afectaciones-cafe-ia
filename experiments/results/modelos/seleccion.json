@@ -1,0 +1,31 @@
+{
+ "seleccion": {
+  "R1": {
+   "clasificador": "xgboost",
+   "config": 1,
+   "cv_media": 0.8040727876028836,
+   "mejor_bruto": "xgboost",
+   "mejor_bruto_media": 0.8040727876028836,
+   "ee_mejor": 0.01572982033734204
+  },
+  "R2_hoja": {
+   "clasificador": "regresion_logistica",
+   "config": 1,
+   "cv_media": 0.7396815236328814,
+   "mejor_bruto": "xgboost",
+   "mejor_bruto_media": 0.7464993325075981,
+   "ee_mejor": 0.007579865369243912
+  },
+  "R2_orig": {
+   "clasificador": "regresion_logistica",
+   "config": 0,
+   "cv_media": 0.7548107864831988,
+   "mejor_bruto": "xgboost",
+   "mejor_bruto_media": 0.7573706201943746,
+   "ee_mejor": 0.01704551503067306
+  }
+ },
+ "base_config_C": {
+  "C": 10.0
+ }
+}

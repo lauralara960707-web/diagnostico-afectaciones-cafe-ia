@@ -1,0 +1,4 @@
+conjunto,clasificador,config,f1_macro,exactitud,recall_roya,f1_roya_vs_sana
+R1_interior,bosque_aleatorio,1,0.7444,0.8314,0.9268,0.9748
+R1,bosque_aleatorio,2,0.7751,0.8118,0.8415,0.935
+R2_hoja,xgboost,12,0.7695,0.8196,0.8293,0.9071

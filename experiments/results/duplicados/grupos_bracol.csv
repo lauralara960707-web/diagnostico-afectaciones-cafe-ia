@@ -1,0 +1,13 @@
+grupo_dup,id,criterio
+G1,813,exacto (sha256)
+G1,1022,exacto (sha256)
+G2,758,"visual, d256=26"
+G2,759,"visual, d256=26"
+G3,1352,"visual, d256=30"
+G3,1356,"visual, d256=30"
+G4,760,"visual, d256=58"
+G4,764,"visual, d256=58"
+G5,469,visual + ORB 99 inliers (D-30)
+G5,471,visual + ORB 99 inliers (D-30)
+G6,909,"visual + ORB 67 inliers, espejada (D-30)"
+G6,911,"visual + ORB 67 inliers, espejada (D-30)"

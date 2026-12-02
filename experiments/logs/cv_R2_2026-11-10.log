@@ -1,0 +1,12 @@
+# Salida de: python -I .trabajo\scripts\cv_busqueda.py R2_hoja R2_orig
+# Inicio 2026-11-10 12:17; fin 2026-11-10 22:27 (código de salida 0). Tiempos en segundos acumulados por conjunto.
+R2_hoja / regresion_logistica: 6 configs listas (110 s)
+R2_hoja / svm_rbf: 20 configs listas (397 s)
+R2_hoja / bosque_aleatorio: 20 configs listas (7295 s)
+R2_hoja / xgboost: 20 configs listas (18069 s)
+== R2_hoja guardado (18069 s)
+R2_orig / regresion_logistica: 6 configs listas (37 s)
+R2_orig / svm_rbf: 20 configs listas (244 s)
+R2_orig / bosque_aleatorio: 20 configs listas (7071 s)
+R2_orig / xgboost: 20 configs listas (18554 s)
+== R2_orig guardado (18554 s)

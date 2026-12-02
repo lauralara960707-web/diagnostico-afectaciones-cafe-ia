@@ -1,0 +1,4 @@
+version,oscuro_anillo_mediana,oscuro_interior_mediana,S4_f1rs,base_roya_a_cercospora,base_roya_a_minador,base_roya_a_sana
+original,0.043,0.007,0.963,15,3,2
+control mediana,0.125,0.006,0.96,31,16,0
+control p10,0.141,0.006,0.963,12,42,0

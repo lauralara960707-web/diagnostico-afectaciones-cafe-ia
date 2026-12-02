@@ -1,0 +1,7 @@
+,nmi_clase,nmi_clase,ari_clase,ari_clase,nmi_bloque,nmi_bloque,nmi_bloque_dentro_clase,nmi_bloque_dentro_clase,nmi_bloque_dentro_clase_permutado,nmi_bloque_dentro_clase_permutado
+,mean,std,mean,std,mean,std,mean,std,mean,std
+conjunto,,,,,,,,,,
+R1,0.166,0.003,0.113,0.004,0.248,0.002,0.262,0.003,0.056,0.001
+R1_interior,0.137,0.016,0.088,0.015,0.217,0.008,0.242,0.021,0.056,0.001
+R2_hoja,0.179,0.009,0.108,0.024,0.117,0.005,0.066,0.008,0.041,0.007
+R2_orig,0.253,0.018,0.161,0.008,0.316,0.018,0.275,0.029,0.051,0.003
